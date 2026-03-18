@@ -1,0 +1,15 @@
+public class CountingApp {
+    public static void main(String[] args) {
+        int count = 0;
+
+        try {
+            while (true) {
+                System.out.println("Count: " + count);
+                count++;
+                Thread.sleep(500); // 500 milliseconds = half second
+            }
+        } catch (InterruptedException e) {
+            System.out.println("Counting interrupted");
+        }
+    }
+}
